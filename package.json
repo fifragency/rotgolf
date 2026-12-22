@@ -1,0 +1,6 @@
+{
+  "name": "rotgolf",
+  "private": true,
+  "scripts": { "online": "wrangler deploy", "proef": "wrangler dev" },
+  "devDependencies": { "wrangler": "^4.177.0" }
+}
